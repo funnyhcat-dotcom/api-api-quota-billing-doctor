@@ -1,0 +1,49 @@
+{
+  "name": "api-api-quota-billing-doctor",
+  "version": "0.1.0",
+  "description": "Audit API quota/billing docs for quota model, billable units, overages, hard/soft limits, rate-limit distinction, reset windows, usage APIs, alerts, plans, invoices, disputes, and privacy.",
+  "type": "module",
+  "bin": {
+    "api-api-quota-billing-doctor": "bin/api-api-quota-billing-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-api-quota-billing-doctor.js examples/good.md --min-score 90 && node bin/api-api-quota-billing-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "quota",
+    "billing",
+    "rate-limit",
+    "usage",
+    "documentation",
+    "cli"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-api-quota-billing-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-api-quota-billing-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-api-quota-billing-doctor#readme",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./src/index.js"
+  }
+}
